@@ -1,0 +1,10 @@
+solver/target/
+.venv/
+__pycache__/
+*.pyc
+# case-study data and results are confidential and never committed
+data/raw/*
+!data/raw/benchmarks/
+data/processed/*
+!data/processed/demo_40/
+results/

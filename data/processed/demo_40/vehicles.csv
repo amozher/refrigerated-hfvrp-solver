@@ -1,0 +1,10 @@
+vehicle_id,vehicle_type,capacity_crates,fixed_cost,cost_per_km,available,emission_kg_co2_per_km,refrig_kg_co2_per_hour,refrig_kg_co2_per_stop,refrig_kg_co2_per_start
+V01,small,100,1000,1.0,1,0.5,3.0,0.6,5.0
+V02,small,100,1000,1.0,1,0.5,3.0,0.6,5.0
+V03,small,100,1000,1.0,1,0.5,3.0,0.6,5.0
+V04,small,100,1000,1.0,1,0.5,3.0,0.6,5.0
+V05,medium,200,1600,1.4,1,0.7,4.5,0.9,7.0
+V06,medium,200,1600,1.4,1,0.7,4.5,0.9,7.0
+V07,medium,200,1600,1.4,1,0.7,4.5,0.9,7.0
+V08,large,300,2200,1.8,1,0.9,6.0,1.2,9.0
+V09,large,300,2200,1.8,1,0.9,6.0,1.2,9.0
